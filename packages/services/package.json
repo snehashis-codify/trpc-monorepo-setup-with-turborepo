@@ -1,0 +1,19 @@
+{
+  "name": "@repo/services",
+  "main": "index.js",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "scripts": {},
+  "packageManager": "pnpm@10.33.0",
+  "devDependencies": {
+    "tsx": "^4.22.4",
+    "typescript": "^6.0.3"
+  },
+  "dependencies": {
+    "zod": "^4.4.3",
+    "@repo/database":"workspace:*"
+  }
+}
